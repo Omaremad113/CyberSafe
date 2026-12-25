@@ -1,0 +1,18 @@
+{
+    "completed_lessons": [
+        "network security",
+        "SQL injection"
+    ],
+    "quiz_scores": [
+        {
+            "topic": "network security",
+            "score": 0,
+            "total": 5
+        },
+        {
+            "topic": "network security",
+            "score": 0,
+            "total": 5
+        }
+    ]
+}

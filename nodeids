@@ -1,0 +1,17 @@
+[
+  "test_project.py::test_build_quiz_questions",
+  "test_project.py::test_empty_answer",
+  "test_project.py::test_grade_written_answer",
+  "test_project.py::test_invalid_choice",
+  "test_project.py::test_json_saving_and_loading",
+  "test_project.py::test_knowledge_base_cache",
+  "test_project.py::test_load_missing_json",
+  "test_project.py::test_main_learn",
+  "test_project.py::test_main_quiz",
+  "test_project.py::test_main_research",
+  "test_project.py::test_new_research_is_saved",
+  "test_project.py::test_normalize_topic",
+  "test_project.py::test_record_lesson",
+  "test_project.py::test_record_quiz_score",
+  "test_project.py::test_trusted_domain"
+]

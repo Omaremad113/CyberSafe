@@ -1,0 +1,77 @@
+{
+    "phishing": {
+        "answer": "Common forms include general email phishing , targeted spear phishing and whaling, voice phishing (vishing), and SMS phishing (smishing). Other forms use QR\n\nParke (2010). Phish : The Biography. Da Capo Press. p. 5. ISBN 9780306819209. Arnum, Eric (March 30, 2000). \"Digital Flashback: Phishing For Tapes On Web\"\n\nVoice phishing , or vishing, is the use of telephony (often Voice over IP telephony) to conduct phishing attacks. Landline telephone services have traditionally\n\nUniversity Press. p. 107. ISBN 978-1-107-00444-3. \" Phishing Activity Trends\" (PDF). Anti- Phishing Working Group. May 2007. Retrieved 2024-12-14. \"APWG\n\nSimulated phishing or a phishing test is where deceptive emails, similar to malicious emails, are sent by an organization to their own staff to gauge their",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Phishing",
+            "https://en.wikipedia.org/wiki/Phish",
+            "https://en.wikipedia.org/wiki/Voice_phishing",
+            "https://en.wikipedia.org/wiki/Anti-Phishing_Working_Group",
+            "https://en.wikipedia.org/wiki/Simulated_phishing"
+        ]
+    },
+    "cross-site scripting": {
+        "answer": "attacks enable attackers to inject client-side scripts into web pages viewed by other users. A cross - site scripting vulnerability may be used by attackers to\n\nand Java Script fetch or XMLHttpRequests, for example, can all work without the user's interaction or even knowledge. Unlike cross - site scripting (XSS),\n\ncredentials) to the website to which the cookie belongs (see cross - site scripting and cross - site request forgery for examples). Tracking cookies, and especially\n\nWindows. Attacking web users with Hyper Text Markup Language (HTML) or Cross - Site Scripting (XSS) injection. Code injections that target the Internet of Things\n\nwhich must only be set by the browser. Cross origin resource sharing Same origin policy Cross - site scripting Cross - site request forgery While there are other",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Cross-site_scripting",
+            "https://en.wikipedia.org/wiki/Cross-site_request_forgery",
+            "https://en.wikipedia.org/wiki/HTTP_cookie",
+            "https://en.wikipedia.org/wiki/Code_injection",
+            "https://en.wikipedia.org/wiki/Cross-site_leaks"
+        ]
+    },
+    "network security": {
+        "answer": "Network security is an umbrella term to describe security controls, policies, processes and practices adopted to prevent, detect and monitor unauthorized\n\nWireless security is the prevention of unauthorized access or damage to computers or data using Wireless networks , which include Wi-Fi networks . The term\n\nprivileged network such as a corporate LAN and even if they were previously verified. The principle is also known as perimeterless security or formerly\n\nAdva Network Security GmbH is a network security company based in Berlin, Germany, with additional locations in Meiningen and Munich. It designs and manufactures\n\ndenial of the computer network and its network -accessible resources. Network security is used on a variety of computer networks , both public and private",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Network_security",
+            "https://en.wikipedia.org/wiki/Wireless_security",
+            "https://en.wikipedia.org/wiki/Zero_trust_architecture",
+            "https://en.wikipedia.org/wiki/Adva_Network_Security",
+            "https://en.wikipedia.org/wiki/Computer_network"
+        ]
+    },
+    "ransomware": {
+        "answer": "(17 March 2022). \"Indicators of Compromise Associated with AvosLocker Ransomeware \" (PDF). FBI Internet Crime Complaint Center. Retrieved 7 May 2022. AnyDesk\n\nSchools ransomeware attack Humble Independent School District (Texas) DDoS attack Huntington Beach Unified High School District (California) ransomeware attack\n\nChanna Mereya Anand Singh Cyber Vaar – Har Screen Crime Scene – Hospital Ransomeware : Part 1 & Part 2 Episode 7 & Episode 8 Control Room Cameo 2022–2024 Kismat\n\nransomware Linux.Encoder.1. On March 4, 2016, Palo Alto Networks added Ransomeware .KeRanger.OSX to their virus database. Two days after, they published",
+        "sources": [
+            "https://en.wikipedia.org/wiki/AnyDesk",
+            "https://en.wikipedia.org/wiki/List_of_2020_cyberattacks_on_U.S._schools",
+            "https://en.wikipedia.org/wiki/Aashish_Kaul",
+            "https://en.wikipedia.org/wiki/KeRanger"
+        ]
+    },
+    "sql injection": {
+        "topic": "SQL injection",
+        "answer": "SOURCE: Wikipedia (background reference)\nTITLE: Code injection\n\nCode injection is a computer security exploit where a program fails to correctly process external data, such as user input, causing it to interpret the data as executable commands. An attacker using this method \"injects\" code into the program while it is running. Successful exploitation of a code injection vulnerability can result in data breaches, access to restricted or critical computer systems, and the spread of malware.\nCode injection vulnerabilities occur when an application sends untrusted data to an interpreter, which then executes the injected text as code. Injection flaws are often found in services like Structured Query Language (SQL) databases, Extensible Markup Language (XML) parsers, operating system commands, Simple Mail Transfer Protocol (SMTP) headers, and other program arguments. Injection flaws can be identified through source code examination, Static analysis, or dynamic testing methods such as fuzzing.\nThere are numerous types of code injection vulnerabilities, but most are errors in interpretation—they treat benign user input as code or fail to distinguish input from system commands. Many examples of interpretation errors can exist outside of computer science,...\n\nSOURCE: Wikipedia (background reference)\nTITLE: SQL injection\n\nIn computing, SQL injection (often abbreviated as SQLi) is a code injection technique used to attack data-driven applications, in which malicious SQL statements are inserted into an entry field for execution (e.g. to dump the database contents to the attacker). SQL injection must exploit a security vulnerability in an application's software, for example, when user input is either incorrectly filtered for string literal escape characters embedded in SQL statements or user input is not strongly typed and unexpectedly executed. SQL injection is mostly known as an attack vector for websites but can be used to attack any type of SQL database.\nSQL injection attacks allow attackers to spoof identity, tamper with existing data, cause repudiation issues such as voiding transactions or changing balances, allow the complete disclosure of all data on the system, destroy the data or make it otherwise unavailable, and become administrators of the database server. Document-oriented NoSQL databases can also be affected by this security vulnerability.\nSQL injection remains a widely recognized security risk due to its potential to compromise sensitive data. The Open Web Application Security Project...",
+        "sources": [
+            {
+                "name": "Wikipedia (background reference)",
+                "title": "Code injection",
+                "url": "https://en.wikipedia.org/wiki/Code_injection",
+                "content": "Code injection is a computer security exploit where a program fails to correctly process external data, such as user input, causing it to interpret the data as executable commands. An attacker using this method \"injects\" code into the program while it is running. Successful exploitation of a code injection vulnerability can result in data breaches, access to restricted or critical computer systems, and the spread of malware.\nCode injection vulnerabilities occur when an application sends untrusted data to an interpreter, which then executes the injected text as code. Injection flaws are often found in services like Structured Query Language (SQL) databases, Extensible Markup Language (XML) parsers, operating system commands, Simple Mail Transfer Protocol (SMTP) headers, and other program arguments. Injection flaws can be identified through source code examination, Static analysis, or dynamic testing methods such as fuzzing.\nThere are numerous types of code injection vulnerabilities, but most are errors in interpretation—they treat benign user input as code or fail to distinguish input from system commands. Many examples of interpretation errors can exist outside of computer science,..."
+            },
+            {
+                "name": "Wikipedia (background reference)",
+                "title": "SQL injection",
+                "url": "https://en.wikipedia.org/wiki/SQL_injection",
+                "content": "In computing, SQL injection (often abbreviated as SQLi) is a code injection technique used to attack data-driven applications, in which malicious SQL statements are inserted into an entry field for execution (e.g. to dump the database contents to the attacker). SQL injection must exploit a security vulnerability in an application's software, for example, when user input is either incorrectly filtered for string literal escape characters embedded in SQL statements or user input is not strongly typed and unexpectedly executed. SQL injection is mostly known as an attack vector for websites but can be used to attack any type of SQL database.\nSQL injection attacks allow attackers to spoof identity, tamper with existing data, cause repudiation issues such as voiding transactions or changing balances, allow the complete disclosure of all data on the system, destroy the data or make it otherwise unavailable, and become administrators of the database server. Document-oriented NoSQL databases can also be affected by this security vulnerability.\nSQL injection remains a widely recognized security risk due to its potential to compromise sensitive data. The Open Web Application Security Project..."
+            }
+        ]
+    },
+    "cloud security": {
+        "topic": "Cloud security",
+        "answer": "SOURCE: Wikipedia (background reference)\nTITLE: Cloud computing\n\nCloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\". It is commonly referred to as \"the cloud\".\n\nSOURCE: Wikipedia (background reference)\nTITLE: Cloud computing security\n\nCloud computing security or cloud security refers to a broad set of policies, technologies, applications, and controls used to protect data, applications, services, and the associated infrastructure of cloud computing. It is a sub-domain of computer security, network security and, more broadly, information security.",
+        "sources": [
+            {
+                "name": "Wikipedia (background reference)",
+                "title": "Cloud computing",
+                "url": "https://en.wikipedia.org/wiki/Cloud_computing",
+                "content": "Cloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\". It is commonly referred to as \"the cloud\"."
+            },
+            {
+                "name": "Wikipedia (background reference)",
+                "title": "Cloud computing security",
+                "url": "https://en.wikipedia.org/wiki/Cloud_computing_security",
+                "content": "Cloud computing security or cloud security refers to a broad set of policies, technologies, applications, and controls used to protect data, applications, services, and the associated infrastructure of cloud computing. It is a sub-domain of computer security, network security and, more broadly, information security."
+            }
+        ]
+    }
+}
